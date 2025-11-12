@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Password Generator</h1>
+
+<!-- password display -->  
+    <div class="display-section">
+      <input type="text" id="passwordDisplay" placeholder="Your password..." readonly />
+      <button id="copyBtn">📋</button>
+    </div>
+
+    <!-- Length Control -->
+    <div class="length-section">
+      <p>Password Length</p>
+      <div class="length-control">
+        <input type="range" id="lengthSlider" min="4" max="20"  />
+        <span id="lengthValue"></span>
+      </div>
+    </div>
+
+    <!-- Checkbox Section -->
+    <div class="options">
+      <div>
+        <input type="checkbox" id="uppercase" class="type">
+        <label for="uppercase">Include Uppercase Letters</label>
+      </div>
+
+      <div>
+        <input type="checkbox" id="lowercase" class="type">
+        <label for="lowercase">Include Lowercase Letters</label>
+      </div>
+
+      <div>
+        <input type="checkbox" id="number" class="type">
+        <label for="number">Include Numbers</label>
+      </div>
+
+      <div>
+        <input type="checkbox" id="symbol" class="type">
+        <label for="symbol">Include Symbols</label>
+      </div>
+    </div>
+
+    <!-- Strength -->
+    <div class="strength-section">
+      <p>Strength</p>
+      <div class="strength-box"></div>
+    </div>
+
+    <!-- Button -->
+    <button class="generate-btn">Generate Password</button>
+  </div>
+
+
+  <script src="recursion.js"></script>
+</body>
+</html>
